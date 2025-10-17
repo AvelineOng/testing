@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUMI Questionnaire</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container my-5">
+        <h1 class="text-center mb-4">Software Usability Measurement Inventory</h1>
+        
+        <!-- Respondent Info -->
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">Informasi Responden</h5>
+                <div class="mb-3">
+                    <label for="respondentId" class="form-label">ID Responden</label>
+                    <input type="text" class="form-control" id="respondentId" required>
+                </div>
+            </div>
+        </div>
+
+        <!-- Questionnaire Form -->
+        <form id="sumiForm">
+            <div id="questionsContainer">
+                <!-- Questions will be loaded here -->
+            </div>
+            
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </div>
+        </form>
+
+        <!-- Results Section -->
+        <div id="resultsSection" class="mt-5 d-none">
+            <h2 class="text-center mb-4">Hasil Jawaban</h2>
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <canvas id="pieChart"></canvas>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button id="newResponse" class="btn btn-secondary">Isi Kuesioner Baru</button>
+                <button id="downloadJson" class="btn btn-info">Download Data JSON</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
